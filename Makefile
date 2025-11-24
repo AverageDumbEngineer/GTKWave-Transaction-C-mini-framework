@@ -4,7 +4,7 @@ CC_FLAGS := -I ./include
 PREFIX := build
 SRC := src
 
-_OBJECTS := linked_list.o main.o traces_gtkwave.o i2c_filter.o
+_OBJECTS := linked_list.o main.o traces_gtkwave.o
 OBJECTS = $(patsubst %,$(PREFIX)/%,$(_OBJECTS))
 
 all: build main.exe
