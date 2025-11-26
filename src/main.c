@@ -147,6 +147,11 @@ int process_data_dump(char *line)
         id[-1] = '\0';
         vcd_update_value(atoi(id), line);
     }
+    else if (strlen(line) > 0){
+        int id = atoi(line + 1);
+        line[1] = '\0';
+        vcd_update_value(id, line);
+    }
 
     return 0;
 }
