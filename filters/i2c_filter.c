@@ -5,6 +5,9 @@
 // This is mostly experimental, so I won't show address and data phases as different
 // It doesn't use traces_gtkwave.h, because it only provides one trace
 //
+//
+// Note: $finish is output by default in main, specifically traces_gtkwave.c does that
+// it's a safe default thing to do, so it will probably stay that way
 #include <stdio.h>
 #include <string.h>
 #include <ctype.h>

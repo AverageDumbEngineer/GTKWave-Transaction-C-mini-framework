@@ -9,7 +9,10 @@ An easy way to write a filter is:
 2) Define methods declared in `vcd_reader.h`
 3) Use methods in `traces_gtkwave.h` to pass back the results as traces and markers
 
+## Ready-made filters
 
+Repository contains examples of filters, such as
+1) I2C filter - it doesn't use `traces_gtkwave.h` as an example of how to completely avoid dynamic memory allocation with 1 trace generated.
 
 CAUTION: This whole repository is still WIP:
 - [ ] Proper tests
